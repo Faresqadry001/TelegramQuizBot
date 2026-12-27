@@ -3,7 +3,7 @@ import os
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, ContextTypes, CallbackQueryHandler
 
-TOKEN = os.getenv("8777970712:AAEyCIsBaSRCZ_J5Z19D2lmWS-I8p-tH5eI")
+TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 
 questions = [
 {
@@ -409,6 +409,8 @@ questions = [
 
 
 
+
+]
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
